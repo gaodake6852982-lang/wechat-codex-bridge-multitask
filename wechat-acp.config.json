@@ -1,0 +1,27 @@
+{
+  "agent": {
+    "preset": "codex",
+    "cwd": "D:/wechat-codex-multitask-workspace",
+    "showThoughts": false
+  },
+  "session": {
+    "idleTimeoutMs": 0,
+    "maxConcurrentUsers": 10
+  },
+  "storage": {
+    "dir": "D:/wechat-codex-multitask-workspace/runtime/wechat-acp-storage"
+  },
+  "intent": {
+    "enabled": true,
+    "classifier": {
+      "enabled": true,
+      "provider": "codex_exec",
+      "mode": "active",
+      "overrideThreshold": 0.9,
+      "clarifyThreshold": 0.6,
+      "timeoutMs": 8000,
+      "model": "",
+      "logTelemetry": true
+    }
+  }
+}

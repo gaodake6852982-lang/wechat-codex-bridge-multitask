@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Runtime and generated work products
+inbox/
+out/
+runtime/
+tasks/
+
+# Local logs and temp files
+*.log
+*.tmp
+*.temp
+~$*
+__pycache__/
+*.pyc
+
+# Root-level generated/exported documents and media
+/*.doc
+/*.docx
+/*.pdf
+/*.ppt
+/*.pptx
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp
+/*.gif
+
+# Docs workspace Word files should stay local
+/docs/*.doc
+/docs/*.docx
+
+# Keep source archives out of the repo
+/*.tgz

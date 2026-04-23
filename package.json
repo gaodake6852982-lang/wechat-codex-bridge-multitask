@@ -1,0 +1,25 @@
+{
+  "name": "wechat-codex-workspace",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "node .\\scripts\\run-wechat-codex.mjs",
+    "login": "node .\\scripts\\run-wechat-codex.mjs --login",
+    "wechat:gui:inspect": "python .\\scripts\\wechat-desktop-gui.py inspect",
+    "wechat:gui:focus": "python .\\scripts\\wechat-desktop-gui.py focus",
+    "test": "node --test test\\*.test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@zed-industries/codex-acp": "^0.11.1",
+    "qrcode": "^1.5.4",
+    "wechat-acp": "^0.1.2"
+  }
+}
